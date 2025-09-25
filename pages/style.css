@@ -1,0 +1,45 @@
+html, body {
+    background: linear-gradient(0deg, #ff5e9d 25%, #fb9a36 80%);
+    background-attachment: fixed;
+}
+
+p {
+    color: green;
+}
+
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.center-box {
+  width: 80%;
+  max-width: 400px;
+  margin: 40px auto; /* centers horizontally */
+  padding: 5vw 3vw;
+  background: #AF7AC5;
+  border: 16px solid #884EA0;
+  text-align: center; /* centers text inside the box */
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 500px) {
+  .center-box {
+    width: 95%;
+    max-width: none;
+    padding: 8vw 2vw;
+  }
+}
+
+h2 {
+    color: black
+}
+
+
+
+
+
+
+
+
+/* * geld voor de styling van het volledige document */
